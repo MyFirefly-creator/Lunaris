@@ -144,7 +144,6 @@ const getPost = async () => {
   try {
     const res = await api.get(`/posts/${slug.value}`)
     post.value = res.data
-    console.log("Post data:", post.value)
 
     comments.value = (post.value.comments || []).map(c => normalizeComment(c))
   } catch (err) {

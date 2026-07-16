@@ -64,7 +64,7 @@ import { ref } from "vue";
 import { useRouter } from "vue-router"; // Router untuk navigasi antar halaman
 import CostumNavbar from "../components/costum-navbar.vue"; // Komponen navbar kustom
 import api from "@/plugins/axios"; // Axios instance yang sudah dikonfigurasi untuk backend Laravel
-import "@/assets/font.css"; // ✅ Import font global agar tampilan konsisten di seluruh halaman
+import "@/assets/font.css"; // Import font global agar tampilan konsisten di seluruh halaman
 
 // =============================
 // 🔹 INISIALISASI STATE

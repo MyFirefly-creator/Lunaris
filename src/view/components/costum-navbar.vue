@@ -265,7 +265,7 @@ const getProfile = async () => {
     const data = response.data.data
 
     if (data) {
-      const baseUrl = import.meta.env.VITE_API_URL || ''
+      const baseUrl = api.defaults.baseURL.replace('/api', '')      
       user.value = {
         username: data.username,
         email: data.email,
@@ -278,8 +278,10 @@ const getProfile = async () => {
       isAdmin.value = data.role === 'admin'
       userName.value = user.value.username
       isLoggedIn.value = true
+
+      console.log('User profile fetched:', user.value)
     }
-  } catch {
+  } catch (error) {
     isLoggedIn.value = false
   } finally {
     isLoading.value = false
